@@ -104,6 +104,7 @@ export const GET = withPartnerProfile(async ({ partner, searchParams }) => {
               tw={cn("mt-5 flex items-center", !percentileLabel && "opacity-0")}
             >
               <img
+                alt=""
                 src="https://assets.dub.co/misc/partner-rewind-2025/top-medallion.jpg"
                 tw="w-6 h-6 mr-2.5"
               />
@@ -122,13 +123,14 @@ export const GET = withPartnerProfile(async ({ partner, searchParams }) => {
             </span>
 
             <img
+              alt=""
               tw="-mb-4 -mr-1 -mt-8 flex h-[280px]"
               src={`${REWIND_ASSETS_PATH}/${step.image}`}
             />
           </div>
         </div>
 
-        <img src="https://assets.dub.co/wordmark.svg" tw="h-16 mb-18" />
+        <img alt="Dub" src="https://assets.dub.co/wordmark.svg" tw="h-16 mb-18" />
       </div>
     ),
     {

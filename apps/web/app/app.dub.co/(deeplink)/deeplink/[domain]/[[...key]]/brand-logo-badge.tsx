@@ -20,6 +20,7 @@ export function BrandLogoBadge({
       className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 shadow-lg shadow-black/10 ring-1 ring-neutral-200"
     >
       <img
+        alt=""
         src={`${GOOGLE_FAVICON_URL}${getApexDomain(link.url)}`}
         className="size-8 shrink-0 overflow-visible rounded-full p-px"
       />

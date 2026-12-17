@@ -30,6 +30,7 @@ export function ProgramSelector({
       label: program.name,
       icon: (
         <img
+          alt=""
           src={program.logo || `${OG_AVATAR_URL}${program.name}`}
           className="size-4 rounded-full"
         />
@@ -51,6 +52,7 @@ export function ProgramSelector({
       label: program.name,
       icon: (
         <img
+          alt=""
           src={program.logo || `${OG_AVATAR_URL}${program.name}`}
           className="size-4 rounded-full"
         />

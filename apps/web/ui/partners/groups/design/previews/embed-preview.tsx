@@ -42,6 +42,7 @@ export function EmbedPreview({ group }: { group: GroupWithProgramProps }) {
         <div className="@[800px]:p-16 @[800px]:gap-12 grid grid-cols-[minmax(0,1fr)_minmax(0,5fr)] gap-8 p-8">
           <div>
             <img
+              alt={program.name}
               className="@[800px]:size-11 size-6"
               src={program.logo || `${OG_AVATAR_URL}${program.name}`}
             />

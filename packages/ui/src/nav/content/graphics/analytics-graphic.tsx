@@ -111,6 +111,7 @@ export function AnalyticsGraphic({ className }: { className?: string }) {
                   </div>
                   <div className="bg-bg-default border-border-subtle text-content-default flex items-center gap-1.5 rounded-full border px-1.5 py-0.5 text-xs">
                     <img
+                      alt=""
                       src={`https://flag.vercel.app/m/${CUSTOMER.country}.svg`}
                       className="relative h-2.5 w-3 rounded-sm"
                     />
