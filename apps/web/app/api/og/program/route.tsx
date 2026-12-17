@@ -119,7 +119,7 @@ export async function GET(req: NextRequest) {
         </svg>
 
         <div tw="relative flex flex-col mx-auto h-full bg-white w-[879px] px-16 py-20 overflow-hidden">
-          {logo && <img src={logo} height={48} />}
+          {logo && <img alt="" src={logo} height={48} />}
           <div
             tw="mt-16 text-left uppercase text-lg"
             style={{ color: brandColor }}

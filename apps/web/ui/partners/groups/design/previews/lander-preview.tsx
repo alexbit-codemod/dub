@@ -200,6 +200,7 @@ export function LanderPreview({ group }: { group: GroupWithProgramProps }) {
                 <div className="animate-fade-in my-0.5 block">
                   {wordmark || logo ? (
                     <img
+                      alt={program.name}
                       className="max-h-7 max-w-32"
                       src={(wordmark ?? logo) as string}
                     />

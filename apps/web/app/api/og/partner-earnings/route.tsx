@@ -58,6 +58,7 @@ export const GET = withPartnerProfile(async ({ partner, searchParams }) => {
         style={{ fontFamily: "Inter Semibold" }}
       >
         <img
+          alt=""
           src={BACKGROUND_IMAGES[background]}
           tw="absolute inset-0"
           style={{ width: WIDTH, height: HEIGHT, objectFit: "cover" }}

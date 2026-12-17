@@ -45,6 +45,7 @@ export function ApplyHeader({
       >
         {group.wordmark || group.logo ? (
           <img
+            alt="Program logo"
             className="max-h-7 max-w-32"
             src={(group.wordmark ?? group.logo) as string}
           />
